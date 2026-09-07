@@ -9,8 +9,8 @@ Official website for **EduPlus Creation**, designed specifically for **Google Pl
 | Attribute | Details |
 | :--- | :--- |
 | **Legal Business Entity** | EduPlus Creation |
-| **Official Email** | [edupluscreation@gmail.com](mailto:edupluscreation@gmail.com) |
-| **Helpline / Phone** | [+91 7296821670](tel:+917296821670) |
+| **Official Email** | [edupluscreation@gmail.com](mailto:edupluscreation@gmail.com) / [manishsankhla350@gmail.com](mailto:manishsankhla350@gmail.com) |
+| **Helpline / Phone** | [+91 7296821670](tel:+917296821670) / [+91 7790877172](tel:+917790877172) |
 | **Registered Address** | Jodhpur, Rajasthan - 342305, India |
 | **Developer Domain** | Educational Apps & Software Solutions |
 
